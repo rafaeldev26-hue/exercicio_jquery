@@ -1,0 +1,29 @@
+header, form {
+    display: flex;
+    justify-content: center;
+}
+
+header {
+    margin-top: 240px;
+    font-size: larger;
+}
+
+input, button, ul {
+    font-size: 24px;
+}
+
+button {
+    margin-left: 5px;
+}
+
+form {
+    height: 50px;
+}
+
+.container {
+    justify-items: center;
+}
+
+li {
+    cursor: pointer;
+}
